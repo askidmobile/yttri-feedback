@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest an idea or something Yttri is missing
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: Можно писать по-русски.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do
+      description: The task or situation, not the solution yet.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How you would like it to work
+  - type: textarea
+    id: now
+    attributes:
+      label: How you handle it today
+      description: A workaround or another app you use for it.

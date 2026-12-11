@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or general feedback
+    url: https://github.com/askidmobile/yttri-feedback/discussions
+    about: Ask a question or share feedback in Discussions.
+  - name: Security issue
+    url: mailto:support@yttri.online
+    about: Report vulnerabilities privately, not in a public issue.
+  - name: Subscription from outside Russia
+    url: https://yttri.online/#international
+    about: Card payments from abroad are not open yet — contact us to arrange it.
