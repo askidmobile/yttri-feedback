@@ -1,5 +1,7 @@
 # Yttri — bugs and ideas
 
+[Telegram channel](https://t.me/ArchTeamAI) · [X (Twitter)](https://x.com/askid_mobile)
+
 Public place to report bugs and suggest features for [Yttri](https://yttri.online/) —
 a local-first personal assistant: mail, calendar, meetings, notes, tasks and money
 in one database on your computer, in Markdown, with an agent that sees them together.
